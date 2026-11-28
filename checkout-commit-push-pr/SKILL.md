@@ -141,9 +141,14 @@ EOF
    After creating the PR, monitor the CI/CD pipeline to ensure all checks pass:
 
    ```bash
-   # Block until all checks complete — no manual polling needed
-   # (add --fail-fast to return as soon as any check fails)
-   gh pr checks <PR-NUMBER> --watch
+   # Block until all checks complete — no manual polling needed.
+   # When available, agent-wait keeps the workspace activity indicator active
+   # while CI is being watched. (Add --fail-fast to return on the first failure.)
+   if command -v agent-wait >/dev/null 2>&1; then
+     agent-wait gh pr checks <PR-NUMBER> --watch
+   else
+     gh pr checks <PR-NUMBER> --watch
+   fi
 
    # View detailed information about a specific workflow run
    gh run view <RUN-ID>
