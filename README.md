@@ -20,6 +20,10 @@ Develops original Culture-inspired names for computers and other devices by defi
 
 Develops a new reusable image house style through guided inspiration curation, style hypotheses, two canonical anchors, a range stress test, and a repository-ready production skill with an archived development record.
 
+### `inline-word-diff`
+
+Shows a change to prose as an inline word-level diff: the changed sentences once, with removed words struck through and added words in bold. A bundled script generates it from the exact before and after text, so the wording approved is the wording applied.
+
 ### `quiet-impossibility`
 
 Creates and evaluates tactile conceptual editorial images in Ruben's established Quiet Impossibility house style. It packages the canonical visual anchors, the full style specification, production prompts, quality gates, and responsive Notion-cover guidance.
