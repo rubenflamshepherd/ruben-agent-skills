@@ -1,0 +1,4 @@
+interface:
+  display_name: "Corporations Canada Annual Return"
+  short_description: "File a federal annual return and archive the receipt"
+  default_prompt: "Use $annual-corporate-return to check the filing year, prepare my Corporations Canada return and ISC update, and verify and archive the result."
