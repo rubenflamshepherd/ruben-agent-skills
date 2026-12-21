@@ -8,6 +8,10 @@ Personal agent skills for shipping changes, recovering agent sessions, cleaning 
 
 Plans, provisions, installs, verifies, and non-destructively repairs production GA4 for Next.js, static/Vite, and Flask/Jinja sites. It uses a keyless Google Cloud service account, keeps personal defaults outside repositories, and stores only non-secret GA resource state with each project.
 
+### `annual-corporate-return`
+
+Handles Corporations Canada Form 22, significant-control review, filing verification and Google Drive archiving. It reads company details from a private local profile.
+
 ### `checkout-commit-push-pr`
 
 Runs the complete Git shipping workflow: creates a branch when needed, commits the current changes, pushes them, opens a pull request, and monitors CI until the required checks pass.
